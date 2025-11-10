@@ -1,0 +1,30 @@
+If Statement
+Example: if (x == 10) { y = 5; }
+
+If-Else Statement
+Example: if (x > 5) { y = 1; } else { y = 0; }
+
+Nested If (If inside If)
+Example: if (x > 0) { if (y < 10) { z = 5; } }
+
+While Loop
+Example: while (i < 10) { i = i + 1; }
+
+For Loop
+Example: for (i = 0; i < 10; i = i + 1) { sum = sum + i; }
+
+Do-While Loop
+Example: do { x = x + 1; } while (x < 5);
+
+Assignment Statement
+Example: x = y + 3;
+
+Arithmetic Expression
+Example: a = (b + c) * d;
+
+Comparison Expression
+Example: (x >= y)
+
+Print Statement
+Example: print("Hello World");
+
